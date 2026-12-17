@@ -1,0 +1,36 @@
+# Maven / Java build output
+target/
+build/
+out/
+*.class
+*.jar
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+.factorypath
+.apt_generated
+.springBeans
+.sts4-cache
+.kotlin
+bin/
+
+# Runtime databases and files
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.log
+*.tmp
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# JVM crash files
+hs_err_pid*
+replay_pid*
